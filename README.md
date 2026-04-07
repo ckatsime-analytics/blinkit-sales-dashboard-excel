@@ -1,4 +1,4 @@
-Blinkit Sales Dashboard (Excel Project)
+## Blinkit Sales Dashboard (Excel Project)
 
 ## 📌 Overview
 This project analyzes Blinkit retail data using Microsoft Excel to uncover key business insights and trends. A dashboard was created to visualize sales performance across different categories, outlet types, and customer preferences.
@@ -26,5 +26,7 @@ Blinkit_Dashboard_Project.pptx
 Blinkit data.csv
 
 👤 Author
+
 Coster Katsime
+
 Business Analytics Professional
